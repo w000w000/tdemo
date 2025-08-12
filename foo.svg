@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="150" viewBox="0 0 600 150" style="font-family:Segoe UI, Tahoma, Geneva, Verdana, sans-serif;">
+  <!-- Transparent background -->
+  
+  <text x="20" y="70" font-size="26" fill="#6264A7" font-weight="600" style="letter-spacing:0.4px">
+    Microsoft Teams requires permission to record.
+  </text>
+  <text x="20" y="115" font-size="22" fill="#6264A7" font-weight="400" style="letter-spacing:0.3px">
+    Please press <tspan fill="#6264A7" font-weight="700">Give Control</tspan> to continue
+  </text>
+</svg>
